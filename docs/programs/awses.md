@@ -1,11 +1,12 @@
 # AhliWeb Software Engineering Standard (AWSES) — Panduan Belajar Rekayasa Perangkat Lunak
 
-- **Version:** v0.2.0
+- **Version:** v0.2.1
 - **Last updated:** 2026-11-29
 - **Status:** **DRAF — materi pengayaan publik, belum ditinjau sebagai modul atau silabus program.**
 - **Penyusun:** Tim Riset AhliKoding.com — AhliWeb.com.
 - **Lingkup:** pembelajaran umum, netral bahasa pemrograman, framework, cloud dan penyedia AI. Bukan standar nasional/internasional, sertifikasi, atau pernyataan kepatuhan. Tidak mengubah silabus yang disetujui.
 - **Changelog:**
+  - v0.2.1 (2026-11-29): tautan ke pemetaan per program dan modul `awses-pemetaan.md` di bagian 11 (issue #304).
   - v0.2.0 (2026-11-29): tambah tiga pelajaran lanjutan (bagian 8–10): rate limiting sadar identitas, modular monolith, dan desain/spesifikasi berbantuan AI; bagian peta, latihan dan bacaan dinomori ulang menjadi 11–13 (issue #311).
   - v0.1.0 (2026-11-28): panduan konseptual, peta jenjang, contoh, latihan dan rubrik (issue #302).
 
@@ -406,6 +407,8 @@ Design token adalah nilai desain bernama (warna, jarak, tipografi) yang disimpan
 | osn | Tidak mengubah silabus kompetisi | Kebiasaan memahami soal, invariant, tes mandiri dan aturan kontes; bukan materi wajib OSN |
 
 Pelajaran lanjutan bagian 8–10 relevan terutama untuk kuliah-coding, dewasa-coding dan proyek lanjut sma-coding yang izin tugasnya sesuai; bagian 10 tunduk pada pagar AI jenjang (bagian 7). Pelajaran itu tidak masuk silabus program mana pun.
+
+Pemetaan rinci per ID modul, CPMK dan minggu, beserta disposisi, rencana PR atomik dan opsi keputusan pemilik, ada di [pemetaan AWSES](awses-pemetaan.md) (DRAF, issue #304).
 
 Peta ini bukan registrasi program baru, penambahan jam/SKS, pengubahan CPMK, atau pengesahan modul. Integrasi formal harus mengikuti review konten karangan, pembaruan silabus/korpus bila perlu, fidelity dan izin pemilik. Jangan menandai modul atau lembar kerja sebagai disetujui tanpa keputusan yang sesuai.
 
