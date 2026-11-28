@@ -1,7 +1,7 @@
 # Program Pembelajaran Coding untuk Dewasa (`dewasa-coding`)
 
-- **Version:** v1.4.1
-- **Last updated:** 2026-11-20
+- **Version:** v1.5.0
+- **Last updated:** 2026-11-29
 - **Status:** DISETUJUI pemilik pada 2026-11-19 (dialog pilihan, beserta rekomendasi penyusun; issue #131). Silabus dienkode ke `data/dewasa-coding/` dengan skema khusus program (ADR-0008) dan didaftarkan di `data/programs.json`. Modul pembelajaran (ADR-0007): 36 modul draf di `content/dewasa-coding/modules/`, terindeks di `data/dewasa-coding/modules.json`; semuanya berstatus `draf` dan belum ditinjau pemilik (per 2026-11-19). Revisi v1.1.0 (rekayasa perangkat lunak berbantuan AI) disetujui pemilik pada 2026-11-19 lewat keputusan #139. Revisi v1.2.0 (jembatan kuliah-coding ke jalur `PRO`) disetujui lewat keputusan #177.
 - **Changeset:** `.changeset/encode-dewasa-coding.md` (minor): silabus disetujui dan dienkode (#131). Revisi v1.1.0: `.changeset/dewasa-coding-v1-1-ai.md` (minor, #139). Riwayat: `.changeset/draf-dewasa-coding.md` (patch), dokumen riset dan silabus draf. Revisi v1.2.0 (#177): `.changeset/jembatan-kuliah-dewasa.md` (minor).
 
@@ -104,6 +104,27 @@ dicatat dengan tanggal) dan, karena data dienkode dari silabus, mengubah
 `silabus.md` dan `data/dewasa-coding/` bersamaan sampai
 `bun run check:fidelity --program dewasa-coding` lulus.
 
+## Materi pengayaan AWSES (DRAF)
+
+Panduan [AWSES](../awses.md) adalah materi pengayaan karangan publik berstatus
+**DRAF** tentang rekayasa perangkat lunak (kebutuhan, kontrak, pengujian, bukti,
+dan AI dengan kendali manusia). Pemetaannya ke modul program ini ada di
+[pemetaan AWSES](../awses-pemetaan.md). Atas keputusan pemilik 2026-11-29
+(issue #304: ruang lingkup kuliah dan dewasa, tautan hanya dari README, lembar di
+luar korpus, silabus tidak diubah), tersedia lembar tambahan berstatus `draf`
+untuk jalur `PRO`:
+
+| Lembar | Modul | Isi |
+| --- | --- | --- |
+| [dw-pro-m9.md](../awses-lembar/dewasa-coding/dw-pro-m9.md) | `DW-PRO-M9` Layanan web dan API | Kontrak API, idempotensi, dan klien yang menghormati `Retry-After` |
+| [dw-pro-m11.md](../awses-lembar/dewasa-coding/dw-pro-m11.md) | `DW-PRO-M11` Konfigurasi, pencatatan, dan operasi dasar | Latihan rilis lokal: gladi, cadangan, smoke test, pemulihan, gerbang 15 ringan |
+| [dw-pro-m12.md](../awses-lembar/dewasa-coding/dw-pro-m12.md) | `DW-PRO-M12` Proyek akhir dan persiapan portofolio | Rantai bukti kebutuhan ke tes dan kartu keputusan tanpa AI |
+
+Pengantar dan cara pakai: [README lembar dewasa](../awses-lembar/dewasa-coding/README.md).
+Lembar ini **tambahan**: badan modul, jam, kebijakan AI (bagian 9.1 silabus), dan
+status `disetujui` modul tidak berubah, dan lembar tetap `draf` sampai pemilik
+menyetujuinya sendiri.
+
 ## Changelog
 
 | Versi | Tanggal | Perubahan |
@@ -117,3 +138,4 @@ dicatat dengan tanggal) dan, karena data dienkode dari silabus, mengubah
 | v1.2.0 | 2026-11-19 | Revisi minor atas keputusan pemilik #177: jembatan kuliah-coding ke jalur `PRO` (bagian 6.1 baris kuliah-coding, bagian 6.2 baru, keputusan 12.7 dan 12.8), berkas data baru `kuliah-bridge.json` dengan skema dan audit, pemeriksaan silang kode lintas program (ADR-0010); modul dan jam `PRO` tidak berubah. |
 | v1.4.0 | 2026-11-20 | Pemilik menyetujui 36 modul belajar lewat dialog pilihan baku ("Setujui semua, catatan jadi tindak lanjut", #125): indeks `modules.json` berstatus `disetujui`; butir catatan tinjauan jadi tindak lanjut revisi; isi silabus dan corpus tidak berubah. |
 | v1.4.1 | 2026-11-20 | Silabus direvisi patch ke v1.2.1 atas keputusan pemilik 2026-11-20 (#281, dialog pilihan baku): bagian 9.1 memuat baris "Pagar belajar jalur `PRO` (anjuran)" (tiga anjuran U-18); anjuran, bukan larangan; modul, jam, dan pemetaan SKKNI tidak berubah; `data/dewasa-coding/` hanya naik versi dan tanggal. |
+| v1.5.0 | 2026-11-29 | Bagian "Materi pengayaan AWSES (DRAF)": rujukan ke panduan, pemetaan, dan lembar tambahan draf `DW-PRO-M9`, `DW-PRO-M11`, dan `DW-PRO-M12` atas keputusan pemilik 2026-11-29 (#304, #314); silabus, korpus, modul, dan jam tidak berubah. |
