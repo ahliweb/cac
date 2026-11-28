@@ -1,7 +1,7 @@
 # Peta Jenjang Program Pembelajaran Coding
 
-- **Version:** v2.8.0
-- **Last updated:** 2026-11-28
+- **Version:** v2.9.0
+- **Last updated:** 2026-11-29
 - **Status:** Dokumen peta (navigasi), bukan silabus. Isinya merangkum keadaan nyata folder program di `docs/programs/`, pembinaan OSN di `docs/silabus/`, dan registri `data/programs.json`. Menyebut status; tidak mengubah isi dokumen program mana pun.
 
 > Ketujuh program (OSN dan enam program coding) **disetujui pemilik dan
@@ -108,6 +108,8 @@ lewat silabus program yang bersangkutan setelah pemilik menyetujui.
 
 [Panduan belajar AhliWeb Software Engineering Standard (AWSES)](awses.md) adalah materi karangan publik berstatus DRAF. Peta penerapan dari TK/SD hingga SMA, kuliah dan dewasa, contoh sintetis, latihan serta rubrik tersedia di sana. Tidak menambah program, SKS atau jam belajar dan tidak mengubah korpus/silabus yang disetujui. Integrasi formal mengikuti ADR-0007 dan review program; pagar AI per jenjang tetap berlaku.
 
+[Pemetaan integrasi AWSES ke program yang ada](awses-pemetaan.md) (DRAF, issue #304) memetakan unit nyata per program, disposisi pakai ulang, adaptasi, atau tunda, rencana PR atomik, dan keputusan yang menunggu pemilik; tidak ada modul yang ditautkan atau diubah.
+
 ## 5. Cara memperbarui peta ini
 
 Perbarui bila: sebuah silabus disetujui, direvisi, atau didaftarkan (`data/programs.json`
@@ -140,3 +142,4 @@ sumbernya.
 | v2.7.1 | 2026-11-20 | Tinjauan berkala pertama riset AI selesai (#151, dipercepat atas instruksi pemilik); tinjauan berikutnya Mei 2027 dicatat di dokumen riset. |
 | v2.7.2 | 2026-11-20 | Pagar belajar U-18 (#281, keputusan pemilik 2026-11-20): `sma-coding` 1.4.2, `kuliah-coding` 1.2.1, `dewasa-coding` 1.2.1 di peta jenjang dan tabel program. |
 | v2.8.0 | 2026-11-28 | Indeks panduan pengayaan AWSES (DRAF), tanpa perubahan korpus atau silabus (#302). |
+| v2.9.0 | 2026-11-29 | Tautan ke pemetaan integrasi AWSES (DRAF), tanpa perubahan korpus, silabus, atau modul (#304). |
