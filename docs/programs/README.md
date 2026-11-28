@@ -120,7 +120,6 @@ sumbernya.
 
 | Versi | Tanggal | Perubahan |
 | --- | --- | --- |
-| v2.8.0 | 2026-11-28 | Indeks panduan pengayaan AWSES (DRAF), tanpa perubahan korpus atau silabus (#302). |
 | v1.0.0 | 2026-11-19 | Peta awal: alur jenjang TK sampai dewasa, tabel program dan status nyata, jembatan, dan rujukan riset ilmu kognitif (issue #127, #128, #129, #130, #131, #133). |
 | v2.0.0 | 2026-11-19 | Keadaan nyata: enam program coding disetujui, terdaftar, dan dienkode (versi silabus sama dengan registri); kolom kebijakan AI per program (#139); tautan `silabus.md`; rujukan dua dokumen riset (#127, #128, #129, #130, #131, #133, #139, #140). |
 | v2.0.1 | 2026-11-19 | Versi silabus tk, sd, smp, kuliah, dan dewasa ke revisi patch (issue #165); kalimat riwayat "belum ada" di bagian 3 disesuaikan dengan silabus yang sudah diperbaiki. |
@@ -140,3 +139,4 @@ sumbernya.
 | v2.7.0 | 2026-11-20 | Pemilik menyetujui 753 modul enam program coding lewat dialog pilihan baku (#125); kolom status modul memakai `disetujui`, catatan tinjauan menjadi tindak lanjut revisi. |
 | v2.7.1 | 2026-11-20 | Tinjauan berkala pertama riset AI selesai (#151, dipercepat atas instruksi pemilik); tinjauan berikutnya Mei 2027 dicatat di dokumen riset. |
 | v2.7.2 | 2026-11-20 | Pagar belajar U-18 (#281, keputusan pemilik 2026-11-20): `sma-coding` 1.4.2, `kuliah-coding` 1.2.1, `dewasa-coding` 1.2.1 di peta jenjang dan tabel program. |
+| v2.8.0 | 2026-11-28 | Indeks panduan pengayaan AWSES (DRAF), tanpa perubahan korpus atau silabus (#302). |
