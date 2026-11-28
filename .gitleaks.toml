@@ -1,0 +1,27 @@
+# Konfigurasi gitleaks repo ini. Dipakai leg keamanan (.github/workflows/keamanan.yml)
+# dan pemindaian lokal: gitleaks git --no-banner --redact --config .gitleaks.toml .
+#
+# Memperluas seluruh aturan bawaan gitleaks; tidak ada aturan yang dimatikan.
+title = "curriculum-as-code gitleaks"
+
+[extend]
+useDefault = true
+
+# Materi ajar di content/ (sandi, token, dan kunci API untuk pelajar) memuat contoh
+# rahasia PALSU yang disengaja. Pengecualian ini SEMPIT: hanya aturan generic-api-key,
+# dan hanya bila NILAI rahasia yang cocok persis salah satu pola palsu di bawah.
+# Sengaja bukan allowlist path: berkas content/ lain tetap dipindai penuh, dan rahasia
+# nyata di berkas yang sama tetap terdeteksi.
+[[allowlists]]
+description = "Nilai palsu yang disengaja di materi ajar (bukan rahasia nyata)"
+condition = "OR"
+targetRules = ["generic-api-key"]
+regexTarget = "secret"
+regexes = [
+  # Contoh kunci di lembar dan modul: KUNCI_PALSU_CONTOH_1, _222, _12345, dst.
+  '''^KUNCI_PALSU_CONTOH_[0-9]+$''',
+  # Contoh token laporan di modul: tok-palsu-12345.
+  '''^tok-palsu-[0-9]+$''',
+  # Penampung nilai token pada contoh kode materi ajar.
+  '''^abcd1234efgh$''',
+]
