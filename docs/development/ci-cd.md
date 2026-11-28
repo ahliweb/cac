@@ -103,12 +103,57 @@ touch the files it covers. By contrast `bun run check:requirements` (step 13), `
 `bun run check:learner-assets` (step 16) and `bun run privacy-check` (step 17)
 are real CI steps.
 
+## Security leg (`keamanan.yml`)
+
+A second workflow, `.github/workflows/keamanan.yml` (name `ci-keamanan`),
+has one job named `keamanan / sast-rahasia-dependensi`. It follows the
+internal cross-portfolio standard for the CI security leg and does not use
+CodeQL. Steps, in order:
+
+1. **Checkout** with `fetch-depth: 0` (the commit range must be available)
+   and `persist-credentials: false`.
+2. **Set up Bun** at the same exact version as `ci.yml`.
+3. **Gitleaks** — pinned version `8.30.1` (download verified against a
+   pinned SHA256 before it runs), run with `--redact` and
+   `--config .gitleaks.toml` over the commit **range** of the event
+   (pull request: base to head; push: before to after), not the whole
+   history. `.gitleaks.toml` extends the default rules and has one narrow
+   allowlist: only rule `generic-api-key`, only when the matched value is
+   one of the deliberate fake examples in the learner materials under
+   `content/` (`KUNCI_PALSU_CONTOH_<n>`, `tok-palsu-<n>`, `abcd1234efgh`).
+   It is a value allowlist, not a path allowlist, so other content files
+   and real secrets in the same files are still caught.
+4. **`bun audit`** — default threshold; the repository has no exception list.
+5. **OpenGrep** — `bun tools/ci/sast/opengrep-scan.ts`: pinned engine
+   (`v2.1.0`, SHA256-verified, also when taken from the cache), the pinned
+   rule copy in `tools/ci/sast/rules/` plus the repo's own rules in
+   `rules/lokal/`, no network after the download. The step fails only on an
+   ERROR finding that is not in `tools/ci/sast/baseline.json`; WARNING and
+   INFO are reported only. At adoption (2026-11-29) there were 0 ERROR
+   findings, so no baseline file exists.
+
+The workflow has `permissions: contents: read`, uploads no SARIF to code
+scanning, and has no `paths` filter so its check is always reported. Making
+the check required in the `main` ruleset is an owner decision, outside this
+repository's files. Updating the engine, the rule commit, or the gitleaks pin
+is its own pull request (see the comments in `opengrep-scan.ts` and
+`tools/ci/sast/rules/SUMBER.md`).
+
+Locally, run it through the CI wrapper and stay under 60 seconds per command
+(`ci-lokal --kunci <name> -- bun tools/ci/sast/opengrep-scan.ts scan`; the
+scan takes about 10 seconds, the script tests `bun test tools/`). Run in
+isolation, `bun test tools/` trips the 85% coverage gate of `bunfig.toml`
+because only the script is loaded; the gate applies to the full
+`bun run test:coverage` run in the Quality job.
+
 ## Triggers
 
 The workflow runs on:
 
 - `push` to `main`.
 - `pull_request`, for any branch (targeting any base).
+
+`keamanan.yml` additionally runs on `workflow_dispatch`.
 
 This means every PR gets a CI run against its proposed changes, and every
 merge to `main` is re-verified on the resulting commit.
@@ -126,9 +171,10 @@ specific job, not added to the top-level block.
 
 ## Action and tool pinning policy
 
-- **GitHub Actions are pinned to a major version tag** (e.g. `@v4`,
+- **Actions in `ci.yml` are pinned to a major version tag** (e.g. `@v4`,
   `@v2`), not to a full commit SHA and not to a floating `@main` or
-  unpinned tag. This tracks the publisher's own compatibility promise for
+  unpinned tag. (The security leg, `keamanan.yml`, differs on purpose: every
+  action there is pinned to a full commit SHA, see "Security leg" below.) This tracks the publisher's own compatibility promise for
   that major version (bug fixes and minor features land automatically,
   breaking changes do not) while still being an explicit, auditable
   reference rather than "whatever is newest today."

@@ -31,6 +31,13 @@ history), **please report it anyway** using the process below — a false
 assumption on our part ("this repo can't hold secrets") is exactly the
 kind of finding this policy exists to catch.
 
+Automated checks: every pull request and push to `main` runs a security job
+(`.github/workflows/keamanan.yml`) with secret scanning (gitleaks), a
+dependency audit (`bun audit`), and static analysis (OpenGrep). Details and
+the deliberate fake examples it tolerates in the learner materials are in
+`docs/development/ci-cd.md`, "Security leg". These checks do not replace
+reporting: if you find something they missed, report it.
+
 ## Supported versions
 
 This project has not yet published a `v1.0.0` release — `package.json`
