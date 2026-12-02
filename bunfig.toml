@@ -2,3 +2,6 @@
 coverage = true
 coverageSkipTestFiles = true
 coverageThreshold = { lines = 0.85, functions = 0.85 }
+# Skrip leg keamanan (tools/ci/sast/, issue #317) memanggil jaringan dan binary eksternal;
+# ujinya tetap dijalankan, tetapi berkasnya tidak dihitung dalam gerbang coverage produk.
+coveragePathIgnorePatterns = ["tools/**"]

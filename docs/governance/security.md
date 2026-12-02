@@ -150,6 +150,11 @@ not a restatement of the adjective. Each statement is labelled:
   contain no secrets, because none are configured for this workflow — no
   step in `ci.yml` reads a repository secret, so there is nothing
   sensitive in this repository's own logs to leak.
+- **[This repository]** The security job (`.github/workflows/keamanan.yml`)
+  runs gitleaks with `--redact`, so a detected secret value is never printed
+  to the CI log, and it has only `contents: read` permission and no secrets.
+  The same job runs `bun audit` and a pinned static analysis (OpenGrep); see
+  `docs/development/ci-cd.md`, "Security leg".
 - **[Downstream platform]** Implement the access-logging requirement
   `docs/governance/privacy.md` ("Access logging") already defines in
   full: log timestamp, actor role/identifier, action, and scope for

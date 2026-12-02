@@ -335,8 +335,26 @@ duplicate it).
 
 ## `.github/workflows/`
 
-**What belongs here:** the CI pipeline (`ci.yml`). See
+**What belongs here:** the CI pipeline (`ci.yml`, job Quality) and the
+security leg (`keamanan.yml`, job `keamanan / sast-rahasia-dependensi`). See
 `docs/development/ci-cd.md`.
+
+## `tools/ci/sast/`
+
+**What belongs here:** the tooling of the security leg (issue #317, internal
+standard for the CI security leg; CodeQL is not used): `opengrep-scan.ts`
+(Bun script: `scan`, `baseline --buat`, `baseline --rapikan`,
+`sinkron-aturan`) and `opengrep-scan.test.ts` (run by `bun test`); `rules/`
+(a copy of the `opengrep/opengrep-rules` rules pinned to one commit, with
+its `LICENSE` and `SUMBER.md`; never edited by hand, refreshed only with
+`sinkron-aturan`); `rules/lokal/` (rules owned by this repository); and
+`baseline.json` (old ERROR findings accepted at adoption, each with a
+reason; it does not exist while there are none). Excluded from Biome
+(`rules/`) and outside the `tsc` scope (`tsconfig.json` includes only `src/`
+and `tests/`).
+
+**What must never go here:** curriculum content, learner data, secrets, or
+baseline entries added only to make a pull request pass.
 
 ## `.github/ISSUE_TEMPLATE/`
 

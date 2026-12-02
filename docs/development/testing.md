@@ -100,6 +100,7 @@ Coverage is configured in `bunfig.toml`:
 coverage = true
 coverageSkipTestFiles = true
 coverageThreshold = { lines = 0.85, functions = 0.85 }
+coveragePathIgnorePatterns = ["tools/**"]
 ```
 
 - `coverage = true` — coverage is collected on every `bun test` run, not
@@ -120,6 +121,12 @@ coverageThreshold = { lines = 0.85, functions = 0.85 }
   cannot be driven to 100% without writing tests that assert nothing. 85%
   is a floor that catches a genuinely untested module while leaving the
   ratchet room to move honestly.
+
+- `coveragePathIgnorePatterns = ["tools/**"]` — the security-leg scanner
+  under `tools/ci/sast/` (issue #317) downloads and runs an external binary,
+  so most of its lines cannot be exercised offline. Its unit tests still run
+  in every `bun test`; the file is only left out of the product coverage
+  table so the 85% floor keeps measuring `src/`.
 
   Note the key names: Bun's threshold table uses the plural `lines` /
   `functions` (not `line` / `function`) — the singular keys are silently
