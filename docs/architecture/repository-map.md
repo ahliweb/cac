@@ -243,8 +243,10 @@ recommendations, and `ai-rekayasa-perangkat-lunak.md` (issue #139), the
 research on AI in software engineering behind the per-programme AI-use
 policies; and `ai-assisted-discovery-design-specification-2026-11-28.md`, a draft
 evidence review on AI-assisted discovery, design and specification (input for
-issues #302 and #304, proposals only). They change no syllabus, corpus or programme document by
-themselves; the policies live in each programme's own syllabus (and, for OSN,
+issues #302 and #304, proposals only) and `agentic-engineering-loop-2026-12-02.md`,
+a draft supplement on an agentic engineering loop for AI-engineering learning
+(issue #322, proposals only). They change no syllabus, corpus or programme
+document by themselves; the policies live in each programme's own syllabus (and, for OSN,
 in `docs/operations/kebijakan-ai-osn.md`).
 
 **What must never go here:** programme-specific syllabi (belong in
