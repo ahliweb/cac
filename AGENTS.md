@@ -50,7 +50,7 @@ Tables, not prose — drift should be visible at a glance.
 | `docs/riset/` | Riset lintas program (authored content, ADR-0007, `DRAF`; tidak mengubah silabus atau corpus): `ilmu-belajar-kognitif.md` (ilmu belajar kognitif, rujukan pedagogi bersama, issue #133) dan `ai-rekayasa-perangkat-lunak.md` (AI dalam rekayasa perangkat lunak, dasar kebijakan AI per program, issue #139), dan `ai-assisted-discovery-design-specification-2026-11-28.md` (tinjauan bukti AI-assisted discovery, desain, dan spesifikasi, masukan untuk #302 dan #304; usulan, `DRAF`). |
 | `.changeset/` | Pending changesets — one Markdown file per user-visible change. |
 | `.github/workflows/` | CI pipeline (`ci.yml`: Quality) and security leg (`keamanan.yml`: gitleaks, `bun audit`, OpenGrep). |
-| `tools/ci/sast/` | Security-leg tooling (issue #317): `opengrep-scan.ts` scanner and its test, the pinned upstream rule copy `rules/` (do not edit by hand; resync with `sinkron-aturan`), repo-owned rules `rules/lokal/`, and `baseline.json` only if adoption had old ERROR findings. Not part of the shipped package or `tsc` scope. |
+| `tools/ci/sast/` | Security-leg tooling (#317): `opengrep-scan.ts` and its test, pinned upstream rules `rules/` (never edit by hand; resync with `sinkron-aturan`), repo rules `rules/lokal/`, optional `baseline.json`. Not shipped, not in `tsc` scope. |
 | `.github/ISSUE_TEMPLATE/` | Bug / feature / curriculum-change issue forms. |
 | `.claude/agents/` | Claude Code executor subagents (`pelaksana-kompleks`, `pelaksana-sederhana`) used by the orchestrator — see "Pedoman Eksekusi Wajib" below. |
 
