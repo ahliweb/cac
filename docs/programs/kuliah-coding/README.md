@@ -1,7 +1,7 @@
 # Program Pembelajaran Coding Perguruan Tinggi (`kuliah-coding`)
 
-- **Version:** v1.4.1
-- **Last updated:** 2026-11-20
+- **Version:** v1.5.0
+- **Last updated:** 2026-11-29
 - **Status:** **DISETUJUI** pemilik program: v1.0 pada 2026-11-19 (issue #130) beserta rekomendasi penyusun, revisi v1.1 (rekayasa perangkat lunak berbantuan AI) lewat keputusan pemilik 2026-11-19 (issue #139). Program **terdaftar** di `data/programs.json` (versi silabus 1.1.0) dan corpusnya ada di `data/kuliah-coding/` (ADR-0006, ADR-0008). Modul belajar (ADR-0007): 24 modul draf (satu per mata kuliah) di `content/kuliah-coding/modules/`, terindeks di `data/kuliah-coding/modules.json`; semuanya berstatus `draf` dan belum ditinjau pemilik (per 2026-11-19). Revisi v1.2.0 (bagian 5, jembatan: 5.1 dari SMA dan baris dewasa-coding di 5.2) disetujui lewat keputusan pemilik 2026-11-19 (issue #177).
 
 > Isi folder ini adalah konten **karangan** (*authored*) menurut
@@ -91,6 +91,25 @@ kuliah-coding` (`src/cli/fidelity/kuliah-coding.ts`). Perubahan isi silabus
 memerlukan persetujuan pemilik baru. Bentuk data tidak berubah pada v1.1 (skema
 dan audit tetap); hanya isi sel dan versi (1.1.0).
 
+## Materi pengayaan AWSES (DRAF)
+
+Panduan [AWSES](../awses.md) adalah materi pengayaan karangan publik berstatus
+**DRAF** tentang rekayasa perangkat lunak (kebutuhan, kontrak, pengujian, bukti,
+dan AI dengan kendali manusia). Pemetaannya ke mata kuliah program ini ada di
+[pemetaan AWSES](../awses-pemetaan.md). Atas keputusan pemilik 2026-11-29
+(issue #304: ruang lingkup kuliah dan dewasa, tautan hanya dari README, lembar di
+luar korpus, silabus tidak diubah), tersedia lembar tambahan berstatus `draf`:
+
+| Lembar | Mata kuliah | Isi |
+| --- | --- | --- |
+| [kul-i-204.md](../awses-lembar/kuliah-coding/kul-i-204.md) | `KUL-I-204` Rekayasa Perangkat Lunak | Kebutuhan tunggal, tes Given/When/Then, tes serentak dan idempotensi, catatan bukti gerbang 9 |
+| [kul-i-401.md](../awses-lembar/kuliah-coding/kul-i-401.md) | `KUL-I-401` Proyek Perangkat Lunak Tim | Pembagian slice, bukti gerbang 9 dan 15, catatan bukti untuk wawancara kode dan sidang |
+
+Pengantar dan cara pakai: [README lembar kuliah](../awses-lembar/kuliah-coding/README.md).
+Lembar ini **tambahan**: badan modul, CPMK, SKS, kebijakan AI, dan status
+`disetujui` modul tidak berubah, dan lembar tetap `draf` sampai pemilik
+menyetujuinya sendiri.
+
 ## Changelog
 
 | Versi | Tanggal | Perubahan |
@@ -103,3 +122,4 @@ dan audit tetap); hanya isi sel dan versi (1.1.0).
 | v0.1.0 | 2026-11-19 | Draf awal folder program (issue #130): README, riset, silabus draf. |
 | v1.4.0 | 2026-11-20 | Pemilik menyetujui 24 modul belajar lewat dialog pilihan baku ("Setujui semua, catatan jadi tindak lanjut", #125): indeks `modules.json` berstatus `disetujui`; butir catatan tinjauan jadi tindak lanjut revisi; isi silabus dan corpus tidak berubah. |
 | v1.4.1 | 2026-11-20 | Silabus direvisi patch ke v1.2.1 atas keputusan pemilik 2026-11-20 (#281, dialog pilihan baku): bagian 6.4 memuat baris "Pagar belajar (anjuran)" (tiga anjuran U-18); anjuran, bukan larangan; tingkat Hijau, Kuning, Merah tidak berubah; mata kuliah dan SKS tidak berubah; `data/kuliah-coding/` hanya naik versi dan tanggal. |
+| v1.5.0 | 2026-11-29 | Bagian "Materi pengayaan AWSES (DRAF)": rujukan ke panduan, pemetaan, dan lembar tambahan draf `KUL-I-204` dan `KUL-I-401` atas keputusan pemilik 2026-11-29 (#304, #314); silabus, corpus, dan modul tidak berubah. |
