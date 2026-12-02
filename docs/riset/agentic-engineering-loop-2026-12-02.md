@@ -1,12 +1,13 @@
 # Agentic engineering loop untuk pembelajaran AI engineering: suplemen riset (DRAF)
 
-- **Version:** v0.2.0
+- **Version:** v0.2.1
 - **Last updated:** 2026-12-02
 - **Status:** **DRAF**, bahan riset untuk issue #322. Bukan perubahan silabus yang disetujui, bukan keputusan pemilik, bukan izin implementasi, dan tidak memutuskan lolos tidaknya gerbang 9 atau 15. Semua butir desain, latihan, dan rubrik di sini adalah **usulan** (proposed). Agent tidak mengubah status ini.
 - **Tracker:** [#322](https://github.com/ahliweb/cac/issues/322) (terbuka; PR draf #323)
 - **Baseline baca:** `origin/main` `6e602d4acee64bf1d999c0992c69f8d84fa36944` (2026-11-29, dibaca dari klon lokal pada 2026-12-02). Ini pembacaan dokumen, bukan audit kode atau CI.
 - **Otoritas:** ADR repo, `AGENTS.md`, dan standar lintas-portofolio internal didahulukan atas dokumen ini.
 - **Changelog:**
+  - v0.2.1 (2026-12-02): pilot dilengkapi rollback dan kriteria lulus atau gagal (penerimaan issue #322).
   - v0.2.0 (2026-12-02): rujukan eksternal dikoreksi menurut pemeriksaan ulang; klaim internal diperiksa ke repo (ADR-0007, ADR-0004, AWSES `awses.md`, pagar AI per program); SHA baseline diganti; pilot dikembalikan ke pagar jenjang dan kebijakan data; klaim penelitian dibatasi pada buktinya.
   - v0.1.0 (2026-12-02): draf awal sesi riset (dibuat sebagai PR draf).
 
@@ -98,6 +99,10 @@ Latihan satu siklus kecil. Belum ada hasil dan tidak ada klaim bahwa latihan ini
 ## Pengukuran pilot (bila diizinkan)
 
 Ukuran hasil belajar dan kualitas tanpa identitas: ketepatan jawaban pada tugas tanpa AI, kemampuan menjelaskan pilihan, jumlah temuan review yang valid, dan waktu pengerjaan ulang. Jangan menilai dari banyaknya kode atau prompt. Metrik biaya dan token tidak relevan bagi pelajar dan tidak dikumpulkan. Garis dasar dan ambang memerlukan keputusan pemilik; tidak ada kenaikan yang dikarang. Laporkan data yang hilang dan faktor pengganggu. Jalankan hanya bila diizinkan pemilik.
+
+- **Rollback pilot:** pilot memakai contoh fiktif dan data sintetis, tanpa data pelajar dan tanpa mutasi produksi. Rollback adalah menghentikan sesi pilot, membuang lembar, catatan, dan cabang latihan yang dibuat, dan memberi pelajar versi tanpa AI. Tidak ada state yang dipulihkan, dan perubahan silabus, corpus, atau kebijakan AI tidak terjadi.
+- **Kriteria lulus:** setiap siklus meninggalkan catatan serah-terima dengan SHA commit, perintah uji, dan kode keluar nyata; peninjau independen tidak menemukan gerbang yang dilompati; pelajar menjelaskan pilihannya tanpa AI; tidak ada data identitas pelajar; tidak ada perubahan aturan atau kode. Ambang numerik, bila perlu, ditetapkan pemilik sebelum pilot.
+- **Kriteria gagal:** bukti hilang atau tidak dapat ditelusuri, ada jalan pintas gerbang, klaim tanpa sumber, atau data identitas terkumpul. Bila gagal, pilot dihentikan, rollback dijalankan, dan temuan dicatat di issue #322.
 
 ## Standar dan rujukan
 
