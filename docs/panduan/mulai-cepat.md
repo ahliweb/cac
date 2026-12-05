@@ -8,14 +8,14 @@ memastikan data kurikulum valid. Butuh sekitar lima menit.
 
 | Kebutuhan | Untuk apa | Catatan |
 | --- | --- | --- |
-| [Bun](https://bun.sh) 1.4.4 | Menjalankan semua perintah. | Versi yang dipakai CI (`.github/workflows/ci.yml`). Cek dengan `bun --version`. |
+| [Bun](https://bun.sh) 1.4.5 | Menjalankan semua perintah. | Versi yang dipakai CI (`.github/workflows/ci.yml`). Cek dengan `bun --version`. |
 | Git | Mengambil repositori. | Tidak perlu bila Anda hanya menerima berkas hasil cetak dari mentor. |
 | `g++` | Hanya untuk `bun run check:module-code`, yang memeriksa contoh C++ di modul bisa dikompilasi. | Tidak perlu untuk `cac validate`, `plan`, `render`, `report`. Hanya perintah itu yang membutuhkannya. |
 | `jq` (opsional) | Membaca berkas JSON di `data/` dari terminal (dipakai di [`guru-sma.md`](guru-sma.md)). | Alternatif tanpa `jq` juga ditunjukkan di sana. |
 
 ```text
 $ bun --version
-1.4.4
+1.4.5
 $ g++ --version | head -1
 g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
 ```
@@ -31,11 +31,11 @@ bun install --frozen-lockfile
 Keluaran `bun install`:
 
 ```text
-bun install v1.4.4 (38afee6c8)
+bun install v1.4.5 (a7733435c)
 
-+ @biomejs/biome@2.5.15
++ @biomejs/biome@2.6.9
 + @changesets/cli@3.0.3
-+ @types/bun@1.4.4
++ @types/bun@1.4.5
 + typescript@7.0.2
 + zod@4.6.7
 ```
