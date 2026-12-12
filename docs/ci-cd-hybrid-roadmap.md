@@ -2,9 +2,9 @@
 
 ## Metadata
 
-- Version: `v1.2.0`
+- Version: `v1.3.0`
 - Last updated: `2026-12-12`
-- Changeset: `Kondisi nyata terverifikasi 2026-12-12: workflow, pin, runner hosted, tanpa rilis atau artefak; item yang belum ada ditandai.`
+- Changeset: `Pin action di ci.yml ke SHA penuh (2026-12-12); baris Pin menjadi Ada. check:fidelity belum di CI (menunggu keputusan pemilik).`
 - Tipe: `referensi`
 
 Status: usulan implementasi. Pelacak: https://github.com/ahliweb/cac/issues/328.
@@ -27,7 +27,7 @@ Sumber: `.github/workflows/ci.yml`, `.github/workflows/keamanan.yml`, `package.j
 | Referensi, fidelity materi, kode contoh modul, aset pembelajar, privasi | Ada | langkah `check:requirements`, `check:module-code`, `check:learner-assets`, `privacy-check` di `ci.yml`; `check:fidelity` dan `check:checklist-fidelity` ada di `package.json`, belum dipanggil `ci.yml` |
 | Leg keamanan | Ada | `keamanan.yml` (`keamanan / sast-rahasia-dependensi`): gitleaks, `bun audit`, OpenGrep terpin |
 | Runner | GitHub-hosted | `ubuntu-latest` (`ci.yml`) dan `ubuntu-24.04` (`keamanan.yml`); repo publik, tidak ada runner lokal |
-| Pin | Sebagian | Bun 1.4.5 dipin; `ci.yml` memakai `actions/checkout@v7` dan `oven-sh/setup-bun@v2` (tag, bukan SHA), sedangkan `keamanan.yml` memakai SHA penuh |
+| Pin | Ada (2026-12-12) | Bun 1.4.5 dipin; `ci.yml` dan `keamanan.yml` memakai SHA penuh dengan komentar versi (`actions/checkout` v7.0.1, `oven-sh/setup-bun` v2.2.0; SHA diverifikasi lewat API tag GitHub) |
 | Entrypoint kanonik yang sama di CI lokal dan hosted | Sebagian | perintah `bun run <skrip>` didefinisikan di `package.json` dan dipanggil workflow; belum ada satu perintah pembungkus |
 | Uji kompatibilitas perubahan schema dan CLI (alias `osn`) | Sebagian | validasi CLI `cac` dan `osn` di `ci.yml`; tidak ada uji perbandingan schema antar versi |
 | Artefak, digest, SBOM, provenance, penandatanganan, publish | Tidak ada | paket `private: true`; `ci-cd.md` menyatakan pipeline tidak menerbitkan rilis; `bun run build` hanya menghasilkan `dist` lokal |
@@ -51,6 +51,10 @@ DevSecOps end-to-end: threat model/data classification, review, secret/SAST/SCA 
 Referensi: [Ansible check mode](https://docs.ansible.com/projects/ansible/latest/playbook_guide/playbooks_checkmode.html), [SSDF](https://csrc.nist.gov/pubs/sp/800/218/final), [SLSA](https://slsa.dev/).
 
 ## Changelog
+
+### 2026-12-12 - v1.3.0
+
+- `ci.yml` memakai SHA penuh untuk `actions/checkout` dan `oven-sh/setup-bun`; baris Pin diubah dari Sebagian menjadi Ada. Entrypoint kanonik tetap Sebagian dan `check:fidelity` belum dipanggil CI.
 
 ### 2026-12-12 - v1.2.0
 
