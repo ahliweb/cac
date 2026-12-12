@@ -151,6 +151,7 @@ issues backing each milestone.
 
 - [`docs/development/testing.md`](docs/development/testing.md) — testing strategy and coverage gate.
 - [`docs/development/ci-cd.md`](docs/development/ci-cd.md) — what CI runs and why.
+- [`docs/ci-cd-hybrid-roadmap.md`](docs/ci-cd-hybrid-roadmap.md) — plan for portable CI and DevSecOps with the verified current state (plan only, #328).
 - [`docs/development/releasing.md`](docs/development/releasing.md) — changesets, versioning, release procedure.
 - [`AGENTS.md`](AGENTS.md) — instructions for AI coding agents working in this repository.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — how to contribute, including proposing curriculum changes.
