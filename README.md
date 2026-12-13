@@ -1,9 +1,24 @@
 # curriculum-as-code
 
+**Belajar untuk semua kalangan — teknologi dan nonteknologi.**
+
+CAC dikembangkan sebagai pusat kurikulum AhliWeb untuk masyarakat umum, pemula komputer, pelajar, pekerja, praktisi, dan pengusaha. Curriculum as Code adalah cara tim mengelola kurikulum, bukan kewajiban peserta belajar coding.
+
+## Mulai belajar di sini (tanpa instalasi)
+
+- [Panduan belajar untuk semua](docs/panduan/belajar-untuk-semua.md) — pilih jalur, coba latihan pertama, dan pelajari cara meminta pendampingan.
+- [Materi coding dewasa](content/dewasa-coding/modules/) — pekerjaan, profesi, pribadi dan bisnis.
+- [Peta program sekolah dan perguruan tinggi](docs/programs/README.md) — program yang telah terdaftar.
+- [Riset integrasi AWPDF/AWLF dan katalog lintas bidang](docs/riset/integrasi-pembelajaran-ahliweb-awpdf-2026-12-13.md) — **DRAF**, pengembangan diri, literasi digital, bisnis, komunikasi, dan lainnya; belum menjadi program aktif.
+
+Anda cukup membaca melalui browser. Git, CLI, Bun dan instalasi di bawah hanya untuk pengembang atau mentor yang membutuhkan tooling. Akses materi umum tidak bergantung pada penguasaan coding. Jangan unggah data pribadi atau rahasia.
+
+## Identitas dan riwayat teknis
+
 > **Perubahan identitas (rename selesai, 2026-11-20):** pemilik menetapkan nama repository **ahliweb/cac**, paradigma **Curriculum as Code (CaC)**, dan identitas produk **AhliKoding Curriculum**. Perintah CLI canonical kini **`cac`** dan nama paket privat **`curriculum-as-code`**; **`osn` tetap tersedia sebagai alias kompatibel** yang berperilaku identik (kebijakan penghapusan: hanya pada rilis MAJOR, paling cepat enam bulan setelah pengumuman dan tanpa pengguna aktif; ADR-0009). Repository **di-rename in-place pada 2026-11-20** dari `ahliweb/osn` (ID repo sama; issue, PR, tag, rilis, dan riwayat terpelihara): URL repository di dokumen ini kini `ahliweb/cac`, `ahliweb/osn` hanya dialihkan, dan dilarang membuat repo baru bernama `osn`. ID program `osn`, `data/osn/`, dan data silabus tidak berubah. Baca [ADR-0009](docs/architecture/adr/0009-cac-platform-identity.md), [rencana migrasi](docs/migrations/2026-11-osn-to-cac.md), [matriks dampak](docs/migrations/2026-11-cac-impact-matrix.md), [kontrak kebutuhan](docs/requirements/identity-cac.md), dan [roadmap](docs/roadmap.md).
 
 
-Curriculum-as-code for the **Silabus Operasional Pembinaan OSN Informatika
+The original curriculum-as-code programme is the **Silabus Operasional Pembinaan OSN Informatika
 2026** (v2.0, 4 September 2026): a typed, validated, versioned
 representation of the 28-week operational syllabus, plus the governance
 documentation that syllabus mandates.
@@ -38,12 +53,9 @@ Panduan berorientasi tugas per peran ada di [`docs/panduan/`](docs/panduan/READM
 - **Not a student data store.** It holds no learner personal data. Sample
   data used anywhere in this repository is synthetic.
 
-What it *is*: a schema, domain model, CLI, and rendering pipeline that
-turn the syllabus's structure — the 28-week programme, the ten official
-topic families, phase gates, assessment weights, mentor SOPs — into
-version-controlled, testable artefacts.
+What it *is*: a public-readable curriculum and learning-material repository, plus schemas, domain models, CLI and rendering tools. The original OSN programme remains unchanged; the proposed expansion to general and non-technology learning is documented separately and does not register unapproved syllabi.
 
-## Quick start
+## Quick start (pengembang dan mentor teknis)
 
 Prerequisites: [Bun](https://bun.sh) (the project pins `1.4.5` in CI —
 see `.github/workflows/ci.yml`).
