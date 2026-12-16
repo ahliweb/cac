@@ -72,7 +72,7 @@ bun test
 | `data/<id>/` (six more programmes) | `sma-coding`, `tk-coding`, `kuliah-coding`, `dewasa-coding`, `sd-coding`, `smp-coding`: each corpus is transcribed from the approved `docs/programs/<id>/silabus.md`, validated by that programme's own schemas (`src/schema/<prefix>-*.ts`), corpus audit (`src/domain/<prefix>-corpus-audit.ts`) and fidelity module (`src/cli/fidelity/<id>.ts`), all wired through the table `src/cli/program-registry.ts` (ADR-0008). `sma-coding` additionally has the optional module index `modules.json` and the grade-X foundation block `foundation.json`. |
 | `tests/unit/` | Fast, isolated tests, one module at a time. |
 | `tests/integration/` | Cross-module tests (requirements-register verification, full-corpus and CLI end-to-end tests). |
-| `docs/development/` | Engineering process docs: testing, CI/CD, releasing. |
+| `docs/development/` | Engineering process docs: testing, CI/CD, releasing, and the proposed AI output quality note. |
 | `docs/architecture/` | System architecture overview, repository map, and Architecture Decision Records (`adr/`). |
 | `docs/requirements/` | The requirements register and its traceability matrices. |
 | `docs/cli/` | The `cac` CLI command reference (with the `osn` alias). |
@@ -154,6 +154,7 @@ issues backing each milestone.
 - [`docs/development/ci-cd.md`](docs/development/ci-cd.md) — what CI runs and why.
 - [`docs/ci-cd-hybrid-roadmap.md`](docs/ci-cd-hybrid-roadmap.md) — plan for portable CI and DevSecOps with the verified current state (plan only, #328).
 - [`docs/development/releasing.md`](docs/development/releasing.md) — changesets, versioning, release procedure.
+- [`docs/development/ai-quality-adoption.md`](docs/development/ai-quality-adoption.md) — proposed AI output quality checks and licence boundaries of external concept sources (reference, proposed).
 - [`AGENTS.md`](AGENTS.md) — instructions for AI coding agents working in this repository.
 - [`CONTRIBUTING.md`](CONTRIBUTING.md) — how to contribute, including proposing curriculum changes.
 - Source document: [`docs/Silabus_Operasional_OSN_Informatika_2026_Siap_Pakai_AhliKoding_AhliWeb.pdf`](docs/Silabus_Operasional_OSN_Informatika_2026_Siap_Pakai_AhliKoding_AhliWeb.pdf) — Silabus Operasional Pembinaan OSN Informatika 2026, v2.0, 4 September 2026, Tim Riset AhliKoding.com dari AhliWeb.com.
