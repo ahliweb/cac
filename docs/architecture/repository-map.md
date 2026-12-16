@@ -283,8 +283,9 @@ rather than restate.
 ## `docs/development/`
 
 **What belongs here:** engineering-process documentation — `testing.md`,
-`ci-cd.md`, `releasing.md`, and `ai-quality-adoption.md` (proposed AI output
-quality note).
+`ci-cd.md`, `releasing.md`, `ai-quality-adoption.md` (proposed AI output
+quality note), and `input-validation-and-sanitization.md` (input validation and
+sanitization standard).
 
 ## `docs/architecture/`
 
