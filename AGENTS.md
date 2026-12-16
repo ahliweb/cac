@@ -41,7 +41,7 @@ Tables, not prose — drift should be visible at a glance.
 | `docs/requirements/` | Requirements register and traceability matrices. |
 | `docs/cli/` | `cac` CLI command reference (documents the `osn` alias and its removal policy). |
 | `docs/panduan/` | Panduan penggunaan berbahasa Indonesia per peran (mentor OSN, guru SMA, siswa, pemilik/peninjau, kontributor); setiap perintah di dalamnya sudah dijalankan. |
-| `docs/development/` | Engineering process docs (testing, CI/CD, releasing). |
+| `docs/development/` | Engineering process docs (testing, CI/CD, releasing) and `ai-quality-adoption.md` (proposed AI output quality note). |
 | `docs/governance/` | Privacy policy, security policy, incident-response procedure. |
 | `docs/operations/` | Operational runbook, syllabus-check procedure, and `kebijakan-ai-osn.md` (kebijakan penggunaan AI untuk pembinaan OSN, #139). |
 | `docs/silabus/` | Faithful Markdown transcription of the source syllabus PDF. |
