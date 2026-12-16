@@ -41,7 +41,7 @@ Tables, not prose — drift should be visible at a glance.
 | `docs/requirements/` | Requirements register and traceability matrices. |
 | `docs/cli/` | `cac` CLI command reference (documents the `osn` alias and its removal policy). |
 | `docs/panduan/` | Panduan penggunaan berbahasa Indonesia per peran (mentor OSN, guru SMA, siswa, pemilik/peninjau, kontributor); setiap perintah di dalamnya sudah dijalankan. |
-| `docs/development/` | Engineering process docs (testing, CI/CD, releasing) and `ai-quality-adoption.md` (proposed AI output quality note). |
+| `docs/development/` | Engineering process docs (testing, CI/CD, releasing), `ai-quality-adoption.md` (proposed AI output quality note) and `input-validation-and-sanitization.md` (input validation and sanitization standard). |
 | `docs/governance/` | Privacy policy, security policy, incident-response procedure. |
 | `docs/operations/` | Operational runbook, syllabus-check procedure, and `kebijakan-ai-osn.md` (kebijakan penggunaan AI untuk pembinaan OSN, #139). |
 | `docs/silabus/` | Faithful Markdown transcription of the source syllabus PDF. |
@@ -159,6 +159,10 @@ Never commit a `data/<program>/` file for a shape that has no corresponding sche
 - Any sample/fixture data representing a learner must be **obviously
   synthetic and pseudonymous** (e.g. clearly fake names, no real school,
   no real identifiers).
+
+## Input validation and sanitization
+
+- **Input validation and sanitization (internal cross-portfolio standard, DL-190).** Every piece of untrusted input (forms, JSON, query strings, headers, file names, uploads) MUST be validated at the server-side trust boundary with an allow-list schema that rejects unknown keys; client-side validation is convenience only. Values are stored in their original form and encoded for the output context (HTML, attribute, URL, JavaScript, CSS, log, CSV); SQL MUST be parameterized and OS commands shell-free. `set:html`, `innerHTML`, `dangerouslySetInnerHTML`, and unparameterized raw SQL MUST NOT be used with user input without written justification in the PR. Every new field MUST have negative tests. Full rules and the review checklist: `docs/development/input-validation-and-sanitization.md` (the local copy of that standard).
 
 ## What requires a changeset
 
