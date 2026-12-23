@@ -1,5 +1,7 @@
 # Panduan penggunaan repositori
 
+**Peserta awam atau nonteknologi:** mulai dari [Belajar untuk semua](belajar-untuk-semua.md), tanpa instalasi, Git atau terminal. Halaman ini selanjutnya berfokus pada tooling untuk mentor dan pengembang. [Riset perluasan AWPDF/AWLF](../riset/integrasi-pembelajaran-ahliweb-awpdf-2026-12-13.md) menjelaskan jalur baru berstatus DRAF; tujuh program terdaftar tidak berubah.
+
 Panduan berbahasa Indonesia, berorientasi tugas ("saya ingin ... lalu
 jalankan ..."), untuk memakai repositori `curriculum-as-code`. Setiap
 perintah di panduan ini sudah dijalankan pada repositori versi 2.6.0 dan
