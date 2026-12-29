@@ -30,7 +30,7 @@ Prasyarat yang disebut video: dasar Python dan sedikit pemrograman berorientasi 
 
 | Topik | Modul yang sudah membahas | Celah yang terlihat |
 | --- | --- | --- |
-| Big O | `content/osn/modules/search-sort.md`; `content/kuliah-coding/modules/kul-i-102.md` bagian 5 | Tidak ada aktivitas menghitung langkah dengan penghitung untuk membandingkan pencarian linear dan biner. |
+| Big O | `content/osn/modules/search-sort.md`; `content/kuliah-coding/modules/kul-i-102.md` bagian 5 | Latihan 3 `search-sort.md` sudah menghitung pergeseran insertion sort; yang belum ada di dua modul itu adalah penghitung untuk membandingkan pencarian linear dan biner. |
 | Array dinamis | `content/osn/modules/struktur-data.md`; `kul-i-102.md` | Kedua modul menyebut "amortized"/"diamortisasi" tanpa menjelaskan penggandaan kapasitas atau penyalinan. |
 | Linked list | `kul-i-102.md` bagian 1 | Penunjuk ekor hanya disinggung di soal latihan. |
 | Stack dan queue | `struktur-data.md`; `kul-i-102.md` | Queue dari linked list dengan head dan tail belum dicontohkan. |
@@ -52,9 +52,9 @@ Ini pertimbangan peninjau, bukan temuan yang sudah diuji pada siswa.
 | Video, waktu | Isi video | Catatan |
 | --- | --- | --- |
 | 2, sekitar 21:00 | Pertumbuhan O(n²) disebut "eksponensial". | Keliru: pertumbuhannya kuadratik. |
-| 3, sekitar 4:00 | List Python dicontohkan sebagai array dinamis yang kapasitasnya biasanya digandakan. | CPython tidak menggandakan; tambahan kapasitasnya sekitar 1/8 ([`listobject.c`, `list_resize`](https://github.com/python/cpython/blob/main/Objects/listobject.c)). |
-| 2, sekitar 27:00 sampai 28:00 | Narasi binary search menyebut perulangan `min` kurang dari `max` dan batas digeser ke tengah. | Bila ditulis persis begitu, elemen bisa terlewat atau perulangan tidak berhenti. Kode di layar belum diperiksa. Pakai versi di `search-sort.md`. |
-| 4, sekitar 20:00 sampai 24:00 | Linimasa media sosial dan struk kasir sebagai contoh linked list. | Perlakukan sebagai ilustrasi, bukan bukti bahwa aplikasi nyata memakai linked list. |
+| 3, sekitar 4:00 dan 24:00 | List Python, `ArrayList` Java, dan `vector` C++ disebut tumbuh dengan digandakan. | Faktornya bergantung implementasi: CPython menambah sekitar 1/8 ([`list_resize`](https://github.com/python/cpython/blob/6ae60fcae859963b7721ddb62eeb9d3ac1e9d584/Objects/listobject.c)), OpenJDK sekitar 1,5 kali ([`ArrayList`](https://github.com/openjdk/jdk/blob/499c9fb68f0cf65294f448857d28622c5d8a9557/src/java.base/share/classes/java/util/ArrayList.java)), dan standar C++ tidak menetapkannya. |
+| 2, sekitar 27:00 sampai 28:00 | Narasi binary search menyebut perulangan `min` kurang dari `max` dan batas digeser ke tengah. | Bila ditulis persis begitu, elemen bisa terlewat atau perulangan tidak berhenti. Kode di layar belum diperiksa. Pakai `batasBawah` di bagian "Binary search" `search-sort.md`; Latihan 6 modul itu sudah melatih jebakan yang sama. |
+| 4, sekitar 20:00 sampai 24:00 | Linimasa media sosial dan struk kasir sebagai contoh linked list. | Perlakukan sebagai ilustrasi, bukan bukti bahwa aplikasi nyata memakai linked list. Alasan pada contoh kasir (penyalinan berulang array) mengabaikan biaya O(1) diamortisasi yang dijelaskan video 3. |
 
 ## 6. Tindak lanjut
 
