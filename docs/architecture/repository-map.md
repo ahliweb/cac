@@ -368,6 +368,15 @@ baseline entries added only to make a pull request pass.
 form used to propose or record a curriculum content change (per
 `AGENTS.md`, "Curriculum content fidelity").
 
+## `.claude/skills/`
+
+**What belongs here:** agent skills, one folder each with `SKILL.md` and its
+scripts. Today: `video-transcript` (fetch video subtitles for study; the
+rules on browser cookies are in the skill).
+
+**What must never go here:** cookies, credentials, personal addresses or
+downloaded transcripts.
+
 ## `.claude/agents/`
 
 **What belongs here:** Claude Code subagent definitions for the
